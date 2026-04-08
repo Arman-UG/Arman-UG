@@ -18,10 +18,12 @@
 ---
 
 ### Connect with me
-- LinkedIn: [your-linkedin-url]
-- Twitter/X: [your-twitter-url]
-- Email: [your-email]
-- Company: [arr-automation-website]
+- LinkedIn: [www.linkedin.com/in/arman-khan-1020a0194]
+- Twitter/X: [@All_Round76783] 
+- Email: 'armanarsh123456@gmail.com'
+-         'arounder263@gmail.com'
+-         'arrautomation001@gmail.com'
+- Company: [https://arrautomation.com]
 
 ---
 
