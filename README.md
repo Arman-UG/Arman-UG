@@ -1,16 +1,28 @@
-## Hi there 👋
+# Hi, I'm Arman 👋
 
-<!--
-**Arman-UG/Arman-UG** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Founder @ Arr Automation · QA Engineer · Masai School**
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### What I do
+- Build and lead automation testing solutions at **Arr Automation**
+- Design end-to-end test frameworks using Selenium & Cypress
+- Write clean, maintainable test code in Java & JavaScript
+- Integrate API testing with Postman & REST-assured
+
+---
+
+### Tech stack
+`Java` `JavaScript` `Selenium` `Cypress` `TestNG` `Maven` `Postman` `Git`
+
+---
+
+### Connect with me
+- LinkedIn: [your-linkedin-url]
+- Twitter/X: [your-twitter-url]
+- Email: [your-email]
+- Company: [arr-automation-website]
+
+---
+
+*Open to QA Engineer roles — let's build something reliable together.*
